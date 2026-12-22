@@ -1,15 +1,15 @@
 [
   {
     "full_name": "rust-lang/rustlings",
-    "stargazers_count": 65077,
-    "open_issues_count": 38,
-    "forks_count": 11300
+    "stargazers_count": 65131,
+    "open_issues_count": 40,
+    "forks_count": 11304
   },
   {
     "full_name": "Developer-Y/cs-video-courses",
-    "stargazers_count": 85201,
-    "open_issues_count": 7,
-    "forks_count": 11671
+    "stargazers_count": 85227,
+    "open_issues_count": 5,
+    "forks_count": 11681
   },
   {
     "full_name": "iamshaunjp/framer-motion",
@@ -33,19 +33,19 @@
     "full_name": "leoforfree/cz-customizable",
     "stargazers_count": 635,
     "open_issues_count": 63,
-    "forks_count": 200
+    "forks_count": 199
   },
   {
     "full_name": "blitz-js/blitz",
-    "stargazers_count": 14112,
+    "stargazers_count": 14113,
     "open_issues_count": 98,
     "forks_count": 802
   },
   {
     "full_name": "garmeeh/next-seo",
-    "stargazers_count": 8546,
+    "stargazers_count": 8548,
     "open_issues_count": 11,
-    "forks_count": 468
+    "forks_count": 467
   },
   {
     "full_name": "evertramos/nginx-proxy-automation",
@@ -55,9 +55,9 @@
   },
   {
     "full_name": "nginx-proxy/acme-companion",
-    "stargazers_count": 7734,
+    "stargazers_count": 7732,
     "open_issues_count": 44,
-    "forks_count": 817
+    "forks_count": 816
   },
   {
     "full_name": "dakshshah96/local-cert-generator",
@@ -67,13 +67,13 @@
   },
   {
     "full_name": "GoogleChromeLabs/carlo",
-    "stargazers_count": 9228,
+    "stargazers_count": 9227,
     "open_issues_count": 57,
     "forks_count": 310
   },
   {
     "full_name": "crsandeep/simple-react-full-stack",
-    "stargazers_count": 1622,
+    "stargazers_count": 1621,
     "open_issues_count": 5,
     "forks_count": 654
   },
@@ -91,27 +91,27 @@
   },
   {
     "full_name": "prisma/prisma1",
-    "stargazers_count": 16358,
+    "stargazers_count": 16356,
     "open_issues_count": 2,
     "forks_count": 836
   },
   {
     "full_name": "Popmotion/popmotion",
-    "stargazers_count": 20173,
+    "stargazers_count": 20178,
     "open_issues_count": 50,
     "forks_count": 664
   },
   {
     "full_name": "mattdesl/module-best-practices",
-    "stargazers_count": 1540,
+    "stargazers_count": 1539,
     "open_issues_count": 7,
     "forks_count": 89
   },
   {
     "full_name": "airbnb/lottie-web",
-    "stargazers_count": 33131,
-    "open_issues_count": 864,
-    "forks_count": 3052
+    "stargazers_count": 33274,
+    "open_issues_count": 866,
+    "forks_count": 3067
   },
   {
     "full_name": "bgando/functionalJS",
@@ -133,9 +133,9 @@
   },
   {
     "full_name": "Sly777/ran",
-    "stargazers_count": 2201,
+    "stargazers_count": 2202,
     "open_issues_count": 89,
-    "forks_count": 160
+    "forks_count": 157
   },
   {
     "full_name": "cujojs/most",
@@ -151,19 +151,19 @@
   },
   {
     "full_name": "nickredmark/staart",
-    "stargazers_count": 312,
+    "stargazers_count": 311,
     "open_issues_count": 0,
     "forks_count": 38
   },
   {
     "full_name": "britecharts/britecharts",
-    "stargazers_count": 3723,
+    "stargazers_count": 3725,
     "open_issues_count": 6,
     "forks_count": 217
   },
   {
     "full_name": "nitin42/react-imgpro",
-    "stargazers_count": 2155,
+    "stargazers_count": 2156,
     "open_issues_count": 7,
     "forks_count": 83
   },
@@ -177,6 +177,6 @@
     "full_name": "dantrain/react-stonecutter",
     "stargazers_count": 1228,
     "open_issues_count": 19,
-    "forks_count": 70
+    "forks_count": 69
   }
 ]
